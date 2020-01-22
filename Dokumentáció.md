@@ -91,7 +91,7 @@ Ezzel megjelenik egy szövegszerkesztő. Adj hozzá egy sort, amely így szól (
 
 Amikor újraindítod a Pi-t, automatikusan el kell indítania a szervert.
 
-### Twitter-bot <br>
+# Twitter-bot <br>
 Ennek az elkészítéséhez regisztráltunk egy e-mail fiókot illetve egy Twitter fiókot ontozo_bot néven. Ezután létrehoztunk egy fejlesztői fiókot is Twitteren. Majd a Raspberrye telepítettük a **tweepy** Python csomagot. Ez biztosítja a kommunikációt a Twitterrel. (Ez a config megtalálható a "water.py" scriptben)<br>
 Telepítsd a "tweety"-t:<br>
 `sudo python3 -m pip install tweepy` <br>
