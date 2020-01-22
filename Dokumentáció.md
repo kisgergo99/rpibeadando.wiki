@@ -32,7 +32,6 @@ Ezenkívül a "template/main.html" fájl írja le a webserver tartalmát.
 `python3.4 -m pip install flask $> python3.4 -m pip install psutil`<br>
 <br>
 
-<br>
 ### water.py
 
 A water.py tartalmazza a hardverekkel (érzékelőkkel) összekötött algoritmusokat.
