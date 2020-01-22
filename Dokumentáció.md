@@ -3,8 +3,6 @@ Miért ezt a témát választottuk? A családom(Kis István Gergő) egyik tagja 
 
 Elöszőr is beszereztük a hozzávaló eszközöket. Elsőnek a legfontosabbat magát a Raspberry-t. A választásunk egy Pi 4 B-re esett, mert találtunk egy jó áron beszerezhető modelt. Utána következett a különböző szenzorok és kábelek beszerzése. A szenzorokat Ebay-en, míg a kábeleket helyik elektornikai üzlekteben vásároltuk meg. A legutolsó lépésként megvásároltuk a szükséges vízpumpát, ezt a Vaterán keresztül szereztük be.
 
-Következő lépés a pumpa elkészítése. A pumpa alapból nem rendelkezett áramellátással csak 2 vezeték volt rajta. Mivel tudtuk, hogy a pumpának 5 volt feszültségre van szüksége ezért ennek ellátására egy régi, nem működő egeret használtunk, vagyis annak az USB csatlakozó részét. A pumpa pozitív kábelét összeforrasztottuk az USB pozitív végével. Majd mind két egység negatív részét bekötöttük a relébe.
-
 Kevetkező lépés a szenzorok bekötése és a megfelelő szoftver megírása. //Nedvesség-érzékelő 
 Elsőnek a talajnedvesség-érzékelő bekötését csináltuk meg //Hőmérésklet és páratartalom
 
@@ -26,6 +24,8 @@ A GPIO elrendezését követve:
 A projekt 3 darab Python scriptből áll (web_plants.py, auto_water.py, water.py). Ehhez szükségeltetik a **Python3**, **pip**, **RPi.GPIO modul**, **flask webserver**, **psutil modul** <br>
 Ezenkívül a "template/main.html" fájl írja le a webserver tartalmát.
 <br><br>
+`cd /home/novenyrendszer`
+`git clone https://github.com/kisgergo99/rpibeadando.git`
 `sudo apt install python3`<br>
 `sudo apt install pip` vagy `sudo apt install pip3`<br>
 `sudo python3 -m pip install RPi.GPIO`<br>
